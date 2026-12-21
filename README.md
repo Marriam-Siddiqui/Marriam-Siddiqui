@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./name-gradient.svg" alt="Marriam Siddiqui"/>
+<img src="./light-pink-name.svg" alt="Marriam Siddiqui"/>
 
 <img
   src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=DB2777&center=true&vCenter=true&width=900&lines=Software+Engineer;AI+and+ML+Engineer;Generative+AI+Builder;Full+Stack+Developer;Automation+and+Cloud+Engineer"

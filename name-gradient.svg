@@ -1,14 +1,6 @@
 <svg width="900" height="90" viewBox="0 0 900 90" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="name-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FBCFE8"/>
-      <stop offset="38%" stop-color="#F472B6"/>
-      <stop offset="72%" stop-color="#C084FC"/>
-      <stop offset="100%" stop-color="#A78BFA"/>
-    </linearGradient>
-  </defs>
   <text x="450" y="66" text-anchor="middle"
         font-family="DM Sans, Segoe UI, sans-serif"
         font-size="56" font-weight="800"
-        fill="url(#name-gradient)">Marriam Siddiqui</text>
+        fill="#FBCFE8">Marriam Siddiqui</text>
 </svg>
